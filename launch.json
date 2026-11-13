@@ -34,8 +34,9 @@
         "rivals"        : 1
     },
     "appVersion": {
-        "version" : 3.3,
-        "subVersion" : 1,
-        "updateMessage" : "<a style='color: black;' href='https://github.com/MADMAN-Modding/FalconsEsportsOverlays/releases/tag/v3.3.1' target='_blank'>Frontend Rewrite</a>"
+        "version" : 5,
+        "subVersion" : 0,
+        "semver" : "5.0.0",
+        "updateMessage" : "<a style='color: black;' href='https://github.com/MADMAN-Modding/FalconsEsportsOverlays/releases/tag/v5.0.0' target='_blank'>Data Handling Overhaul & UI Rework</a>"
     }
 }
